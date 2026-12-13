@@ -1,62 +1,17 @@
 import { GlucoseBenchmark } from "./ResearchStudy";
 import { Benchmark } from "./Benchmark";
 import { Evidence } from "./Evidence";
-import { Check, ArrowRight } from "lucide-react";
+import study from "../study-results.json";
+import { Check } from "lucide-react";
 export function Methods() {
   return (
-    <div className="methodsread">
-      <p className="methodintro">
-        The model predicts how glucose enters a coating and how quickly its
-        enzyme consumes it. The strongest evidence is the measured glucose
-        affinity of GO-bound enzyme. Transport through our own coating and its
-        active enzyme capacity still need measurement.
-      </p>
-      <GlucoseBenchmark />
-      <details className="fold">
-        <summary>
-          Additional numerical benchmark · amperometric membrane
-        </summary>
-        <Benchmark />
-      </details>
-      <details className="fold">
-        <summary>Parameter audit and original research papers</summary>
-        <Evidence />
-      </details>
-      <details className="fold">
-        <summary>How the sensing layer works</summary>
-        <div className="prose">
-          <ol>
-            <li>
-              Glucose enters the coating from a constant-concentration solution.
-            </li>
-            <li>Glucose diffuses through the GO–GOx layer along its depth.</li>
-            <li>Immobilized glucose oxidase catalyzes glucose oxidation.</li>
-            <li>
-              Reaction products may subsequently contribute to an
-              electrochemical signal.
-            </li>
-          </ol>
-          <div className="trade">
-            <span>
-              Thin coating
-              <br />
-              <b>Short diffusion path</b>
-            </span>
-            <ArrowRight />
-            <span>
-              Thick coating
-              <br />
-              <b>More enzyme per area</b>
-            </span>
-          </div>
-          <p>
-            Greater thickness can increase mass-transfer resistance and reduce
-            access to enzyme near the electrode.
-          </p>
-        </div>
-      </details>
-      <details className="fold">
-        <summary>Transport and reaction model</summary>
+    <article className="methodsread method-guide">
+      <section>
+        <h2>How does thickness change the response?</h2>
+        <p>Glucose enters the coating from the solution. An enzyme called glucose oxidase consumes it. A thicker coating holds more enzyme at the same loading per volume, but glucose travels farther to reach the deepest enzyme.</p>
+        <p>We compared four thicknesses at 5 mM glucose under 24 combinations of material properties. In each of the 96 runs we asked how much glucose the coating consumed per second, and how long it took to reach 90% of that steady rate.</p>
+        <details className="fold">
+        <summary>See the equations and boundary conditions</summary>
         <div className="prose">
           <div className="equation">
             J = −D ∂C/∂x
@@ -77,8 +32,14 @@ export function Methods() {
           </p>
         </div>
       </details>
-      <details className="fold">
-        <summary>Numerical verification</summary>
+      </section>
+      <section>
+        <h2>How did we check the calculation?</h2>
+        <p>We used the equation from a published study of a 5 µm hydrogel. It predicts how much enzyme activity is available when glucose must diffuse into the layer. The equation and our simulation both gave <strong>{(study.benchmark.referenceEta * 100).toFixed(2)}% utilization</strong> to two decimal places.</p>
+        <details className="fold"><summary>Compare the paper’s curve with ours</summary><GlucoseBenchmark /></details>
+        <details className="fold"><summary>See the second published model comparison</summary><Benchmark /></details>
+        <details className="fold">
+        <summary>Check the solver accuracy</summary>
         <div className="prose">
           <p>
             Cell-centred finite volumes use backward Euler time integration,
@@ -106,7 +67,11 @@ export function Methods() {
           </p>
         </div>
       </details>
-      <details className="fold">
+      </section>
+      <section>
+        <h2>What still needs testing?</h2>
+        <p>The hydrogel check tells us the calculation works for that published case. We still need to measure how quickly glucose moves through our own hydrated coating and how much enzyme stays active. Electrical current will be measured on the fabricated electrode.</p>
+        <details className="fold">
         <summary>Assumptions and limitations</summary>
         <div className="prose">
           <p>
@@ -127,7 +92,8 @@ export function Methods() {
           </p>
         </div>
       </details>
-      <details className="fold">
+        <details className="fold"><summary>Look up a parameter or its source</summary><Evidence /></details>
+        <details className="fold">
         <summary>Scientific references</summary>
         <div className="prose">
           <p>
@@ -161,6 +127,7 @@ export function Methods() {
           </ol>
         </div>
       </details>
-    </div>
+      </section>
+    </article>
   );
 }

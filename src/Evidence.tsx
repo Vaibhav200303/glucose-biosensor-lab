@@ -59,48 +59,14 @@ export function Evidence() {
         transport proxy and a volumetric rate scenario. Select a parameter to
         inspect its extraction and conversion.
       </p>
-      <div className="tablewrap">
-        <table>
-          <thead>
-            <tr>
-              {[
-                "Parameter",
-                "Value",
-                "Unit",
-                "Source",
-                "Evidence type",
-                "Applicability",
-              ].map((x) => (
-                <th key={x}>{x}</th>
-              ))}
-            </tr>
-          </thead>
-          <tbody>
-            {[...Object.values(db.parameters), ...db.context].map((row) => (
-              <tr key={row.name}>
-                <td>
-                  <details>
-                    <summary>{row.name}</summary>
-                    {detail(row)}
-                  </details>
-                </td>
-                <td>{row.value}</td>
-                <td>{row.unit}</td>
-                <td>
-                  {row.source ? (
-                    <a href={db.sources[row.source - 1].url}>
-                      [{row.source}] {db.sources[row.source - 1].short}
-                    </a>
-                  ) : (
-                    "Project"
-                  )}
-                </td>
-                <td>{row.kind}</td>
-                <td>{row.interpretation}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
+      <div className="parameter-list">
+        {[...Object.values(db.parameters), ...db.context].map((row) => (
+          <details key={row.name}>
+            <summary><span>{row.name}</span><strong>{row.value} {row.unit}</strong></summary>
+            <p>{row.kind}</p>
+            {detail(row)}
+          </details>
+        ))}
       </div>
       <h4>Numbered references</h4>
       <ol>

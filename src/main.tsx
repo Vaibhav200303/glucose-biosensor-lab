@@ -292,6 +292,7 @@ function App() {
               className={i === tab ? "active" : ""}
               onClick={() => {
                 setTab(i);
+                window.scrollTo(0, 0);
                 play(false);
               }}
             >
@@ -324,7 +325,7 @@ function App() {
                     "",
                     "Choose a coating to inspect. Each run compares all three at the same glucose concentration.",
                     "Predicted glucose consumption in the hydrated coating.",
-                    "Trace each input to its source and inspect the numerical checks.",
+                    "Follow glucose through the coating, then see how we checked the predictions.",
                   ][tab]
                 }
               </p>

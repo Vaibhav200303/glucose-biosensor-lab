@@ -490,3 +490,28 @@ header .presentation-toggle { margin-left: auto; min-height: 38px; }
  header nav button { min-height: 44px; }
  .intro-actions { gap: 4px 14px; }
 }
+
+.method-guide { max-width: 840px; margin-inline: auto; }
+.method-guide > section { padding: 18px 0 24px; border-top: 1px solid #c9d6cf; }
+.method-guide > section > h2 { margin: 0 0 10px; font-size: clamp(20px, 2vw, 27px); }
+.method-guide > section > p { max-width: 70ch; margin: 0 0 12px; font-size: 16px; line-height: 1.6; }
+.method-guide .fold { margin: 0; border: 0; border-bottom: 1px solid #dbe4df; background: transparent; }
+.method-guide .fold > summary, .parameter-list summary { padding: 12px 4px; cursor: pointer; color: #24594f; }
+.parameter-list > details { border-bottom: 1px solid #d4dfda; }
+.parameter-list strong { margin-left: .65em; font-variant-numeric: tabular-nums; }
+.method-guide a, .parameter-list, .equation { overflow-wrap: anywhere; }
+@media screen and (max-width: 650px) {
+  .app { padding-bottom: calc(60px + env(safe-area-inset-bottom)); }
+  .app > header { min-height: 52px; padding-block: 5px; }
+  header nav { position: fixed; z-index: 30; inset: auto 0 0; width: 100%; display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 0; background: #173b3e; padding-bottom: env(safe-area-inset-bottom); }
+  header nav button { justify-content: center; min-width: 0; min-height: 52px; padding: 10px 0; font-size: clamp(12px,3.5vw,15px); border-bottom: 0; border-top: 3px solid transparent; }
+  header nav button.active { border-top-color: #a6d7c6; }
+  html { scroll-padding-bottom: 65px; }
+  .workspace, .intro { padding-block: 12px 18px; }
+  .intro-actions button, .controlbody button, .runsummary > button, .coatings span { min-height: 44px; }
+  .method-guide > section { padding-block: 16px 20px; }
+  .method-guide .fold > summary { min-height: 44px; line-height: 1.45; }
+  .method-guide .prose { padding: 10px 2px; }
+  .method-guide .benchmark, .method-guide .fold { min-width: 0; max-width: 100%; }
+  .method-guide .sourcebody { padding-inline: 6px; }
+}
