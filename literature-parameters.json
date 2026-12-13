@@ -1,0 +1,345 @@
+{
+  "version": "2.0",
+  "sources": [
+    {
+      "id": 1,
+      "short": "Zhou et al.",
+      "authors": "Liya Zhou, Yanjun Jiang, Jing Gao, Xinqiang Zhao, Li Ma",
+      "year": 2012,
+      "journal": "Applied Biochemistry and Biotechnology",
+      "title": "Graphene Oxide as a Matrix for the Immobilization of Glucose Oxidase",
+      "doi": "10.1007/s12010-012-9884-4",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22965306/",
+      "reason": "GO–GOx adsorption and biochemical initial-rate measurements closely match the enzyme/support pair.",
+      "fullText": "https://www.researchgate.net/publication/230829889_Graphene_Oxide_as_a_Matrix_for_the_Immobilization_of_Glucose_Oxidase"
+    },
+    {
+      "id": 2,
+      "short": "Roberts et al.",
+      "authors": "Jason R. Roberts, Jaebum Park, Kristen Helton, Natalie Wisniewski, Michael J. McShane",
+      "year": 2012,
+      "journal": "Journal of Diabetes Science and Technology",
+      "title": "Biofouling of Polymer Hydrogel Materials and its Effect on Diffusion and Enzyme-Based Luminescent Glucose Sensor Functional Characteristics",
+      "doi": "10.1177/193229681200600605",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3570866/",
+      "reason": "Through-slab glucose measurements in three hydrated sensor materials provide transport scenarios at the kinetic assay temperature."
+    },
+    {
+      "id": 3,
+      "short": "Baronas et al.",
+      "authors": "Romas Baronas, Feliksas Ivanauskas, Juozas Kulys",
+      "year": 2003,
+      "journal": "Sensors",
+      "title": "The Influence of the Enzyme Membrane Thickness on the Response of Amperometric Biosensors",
+      "doi": "10.3390/s30700248",
+      "url": "https://www.mdpi.com/1424-8220/3/7/248",
+      "reason": "Published volumetric model cases share the units and reaction law required here."
+    },
+    {
+      "id": 4,
+      "short": "Liu et al.",
+      "authors": "Yong Liu, Ding Shan Yu, Chao Zeng, Zongcheng Miao, Liming Dai",
+      "year": 2010,
+      "journal": "Langmuir",
+      "title": "Biocompatible Graphene Oxide-Based Glucose Biosensors",
+      "doi": "10.1021/la100886x",
+      "url": "https://case.edu/cse/eche/daigroup/Journal%20Articles/2010/Liu-2010-Biocompatible%20Graphe.pdf",
+      "reason": "Covalently attached GOx on GO/Pt provides experimental glucose challenges."
+    },
+    {
+      "id": 5,
+      "short": "Rousset et al.",
+      "authors": "Nassim Rousset, Rubén López Sandoval, Mario Matteo Modena, Andreas Hierlemann, Patrick M. Misun",
+      "year": 2022,
+      "journal": "Microsystems & Nanoengineering",
+      "title": "Modeling and measuring glucose diffusion and consumption by colorectal cancer spheroids in hanging drops using integrated biosensors",
+      "doi": "10.1038/s41378-021-00348-w",
+      "url": "https://www.nature.com/articles/s41378-021-00348-w",
+      "reason": "GOx-functionalized hydrogel on platinum gives a practical micrometre-scale geometry anchor.",
+      "fullText": "https://www.research-collection.ethz.ch/server/api/core/bitstreams/292f5987-e4b0-4416-8f1f-cd2b9dc6164d/content"
+    },
+    {
+      "id": 6,
+      "short": "Devida et al.",
+      "authors": "Juan M. Devida, Facundo Herrera, M. Antonieta Daza Millone, Félix G. Requejo, Diego Pallarola",
+      "year": 2023,
+      "journal": "ACS Omega",
+      "title": "Electrochemical Fine-Tuning of the Chemoresponsiveness of Langmuir–Blodgett Graphene Oxide Films",
+      "doi": "10.1021/acsomega.3c03220",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10399176/",
+      "reason": "Separates untreated GO from partially and fully electroreduced films and reports GOx surface coverage.",
+      "fullText": "https://ri.conicet.gov.ar/bitstream/handle/11336/219929/CONICET_Digital_Nro.62fc05e1-79a9-4774-be0a-a5b19c21ea92_B.pdf"
+    },
+    {
+      "id": 7,
+      "short": "Güler et al.",
+      "authors": "Muhammet Güler, Adem Zengin, Murat Alay",
+      "year": 2023,
+      "journal": "Analytical Biochemistry",
+      "title": "Fabrication of glucose bioelectrochemical sensor based on Au@Pd core-shell supported by carboxylated graphene oxide",
+      "doi": "10.1016/j.ab.2023.115091",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0003269723000568",
+      "reason": "Published amperometric response for an explicitly different GO composite. Only the original abstract was used.",
+      "abstract": "https://pubmed.ncbi.nlm.nih.gov/36863551/"
+    }
+  ],
+  "parameters": {
+    "L": {
+      "name": "Coating thickness",
+      "value": 5,
+      "unit": "µm",
+      "si": "5 × 10⁻⁶ m",
+      "source": 5,
+      "kind": "Design Variable",
+      "loc": "Fig. 1b and electrode design section",
+      "original": "5 µm functionalized hydrogel",
+      "conditions": "GOx hydrogel deposited on a platinum microelectrode; film geometry reported by authors.",
+      "interpretation": "Selected design anchor. Hydrated GO coating thickness needs independent measurement. The 1–80 µm exploration includes the 80 µm numerical case in [3], Fig. 4."
+    },
+    "bulk": {
+      "name": "Bulk glucose",
+      "value": 5,
+      "unit": "mM",
+      "si": "5 mol/m³",
+      "source": 4,
+      "kind": "Design Variable",
+      "loc": "Fig. 2 and caption",
+      "original": "5 mM glucose challenge",
+      "conditions": "EDC/NHS-coupled GOx on GO/Pt; 0.4 M PBS, pH 7.4; +0.4 V vs Ag/AgCl.",
+      "interpretation": "Selected reservoir challenge. The sweep extends to the published 30 mM challenge. Linear current response was reported only to 22 mM."
+    },
+    "D": {
+      "name": "Effective glucose diffusivity",
+      "value": 2.5e-10,
+      "unit": "m²/s",
+      "si": "2.5 × 10⁻¹⁰ m²/s",
+      "source": 2,
+      "kind": "Literature Estimate",
+      "loc": "Table 1 and Diffusion methods",
+      "original": "(2.5 ± 0.08) × 10⁻⁶ cm²/s",
+      "conditions": "Untreated p(HEMA-co-AM), no enzyme in diffusion slab; 25 °C, PBS, 1 M donor. Fit to Fickian flux; uncertainty is 95% CI.",
+      "interpretation": "Multiply cm²/s by 10⁻⁴. This open, hydrated copolymer is a transport proxy. GO stacking, hydration, partitioning and enzyme can change the effective value."
+    },
+    "km": {
+      "name": "Michaelis constant",
+      "value": 45.67,
+      "unit": "mM",
+      "si": "45.67 mol/m³",
+      "source": 1,
+      "kind": "Literature-Derived",
+      "loc": "Catalytic kinetics; Fig. S5",
+      "original": "45.67 mM immobilized GOx",
+      "conditions": "Adsorbed GOx on modified-Hummers GO; 25 °C, colorimetric initial rates; activity protocol uses pH 7 phosphate buffer. Immobilization buffer pH 4.1.",
+      "interpretation": "Lineweaver–Burk fit. Best material match found for a biochemical rate. An apparent constant may already include local transfer resistance; adding film diffusion may double-count part of it."
+    },
+    "v": {
+      "name": "Volumetric maximum rate",
+      "value": 0.1,
+      "unit": "mol/m³/s",
+      "si": "0.1 mol m⁻³ s⁻¹",
+      "source": 3,
+      "kind": "Model Assumption",
+      "loc": "Fig. 2, curve 3",
+      "original": "10⁻⁷ mol cm⁻³ s⁻¹",
+      "conditions": "Numerical enzyme-membrane study; no measured active loading for our film.",
+      "interpretation": "Multiply by 10⁶. A published modelling case in compatible units. Surface coverage, applied enzyme mass and peak current do not supply the retained active capacity per wet film volume."
+    },
+    "T": {
+      "name": "Simulation duration",
+      "value": 180,
+      "unit": "s",
+      "si": "180 s",
+      "source": 0,
+      "kind": "Design Variable",
+      "loc": "Local numerical design",
+      "original": "180 s",
+      "conditions": "Common observation window for every member of a sweep.",
+      "interpretation": "Extended to test slow transport scenarios. Equilibrium is checked independently."
+    },
+    "n": {
+      "name": "Spatial resolution",
+      "value": 100,
+      "unit": "cells",
+      "si": "100 (dimensionless)",
+      "source": 0,
+      "kind": "Model Assumption",
+      "loc": "Local numerical design",
+      "original": "100 finite volumes",
+      "conditions": "Uniform one-dimensional depth mesh.",
+      "interpretation": "Verified using 50, 100, 200 and 400 cells."
+    }
+  },
+  "context": [
+    {
+      "name": "Glucose diffusivity · slow",
+      "value": 8.1e-12,
+      "unit": "m²/s",
+      "si": "8.1 × 10⁻¹² m²/s",
+      "source": 2,
+      "kind": "Literature-Derived",
+      "loc": "Table 1, untreated pHEMA",
+      "original": "(8.1 ± 0.38) × 10⁻⁸ cm²/s",
+      "conditions": "Untreated pHEMA, no enzyme in diffusion slab; 25 °C, PBS, 1 M donor. Fit to Fickian flux; uncertainty is 95% CI.",
+      "interpretation": "Multiply by 10⁻⁴. Lower transport stress case; different polymer."
+    },
+    {
+      "name": "Glucose diffusivity · fast",
+      "value": 2.7e-10,
+      "unit": "m²/s",
+      "si": "2.7 × 10⁻¹⁰ m²/s",
+      "source": 2,
+      "kind": "Literature-Derived",
+      "loc": "Table 1, untreated pAM",
+      "original": "(2.7 ± 0.15) × 10⁻⁶ cm²/s",
+      "conditions": "Untreated pAM, no enzyme in diffusion slab; 25 °C, PBS, 1 M donor. Fit to Fickian flux; uncertainty is 95% CI.",
+      "interpretation": "Multiply by 10⁻⁴. Upper transport stress case; different polymer."
+    },
+    {
+      "name": "Apparent electrode Km",
+      "value": 1.7,
+      "unit": "mM",
+      "si": "1.7 mol/m³",
+      "source": 6,
+      "kind": "Literature-Derived",
+      "loc": "Fig. 5 and Table 2, GO column",
+      "original": "1.7 ± 0.1 mM",
+      "conditions": "Langmuir–Blodgett GO film; 22 °C, pH 7.4 PBS, ferrocenemethanol mediator.",
+      "interpretation": "Current fit; lower stress case. The biochemical and electrode fits do not define a statistical confidence interval."
+    },
+    {
+      "name": "GOx surface loading",
+      "value": 1.05e-12,
+      "unit": "mol/cm²",
+      "si": "1.05 × 10⁻⁸ mol/m²",
+      "source": 6,
+      "kind": "Literature-Derived",
+      "loc": "Fig. 4 and Table S2",
+      "original": "1.05 × 10⁻¹² mol/cm²",
+      "conditions": "SPR mass uptake for GOx binding to unreduced GO in PBS.",
+      "interpretation": "Multiply by 10⁴. Lacks the active fraction, matched turnover and wet volume needed to establish film Vmax."
+    },
+    {
+      "name": "Assay temperature",
+      "value": 25,
+      "unit": "°C",
+      "si": "298.15 K",
+      "source": 1,
+      "kind": "Published Value",
+      "loc": "Determination of activity and kinetic parameters",
+      "original": "25 °C",
+      "conditions": "Adsorbed GOx on modified-Hummers GO; 25 °C, colorimetric initial rates; activity protocol uses pH 7 phosphate buffer. Immobilization buffer pH 4.1.",
+      "interpretation": "Reference condition only. No temperature dependence fitted."
+    },
+    {
+      "name": "Activity buffer pH",
+      "value": 7,
+      "unit": "pH",
+      "si": "7 (dimensionless)",
+      "source": 1,
+      "kind": "Published Value",
+      "loc": "Determination of activity and kinetic parameters",
+      "original": "pH 7 phosphate buffer",
+      "conditions": "Adsorbed GOx on modified-Hummers GO; 25 °C, colorimetric initial rates; activity protocol uses pH 7 phosphate buffer. Immobilization buffer pH 4.1.",
+      "interpretation": "Assay buffer and adsorption buffer differ. No pH dependence fitted."
+    },
+    {
+      "name": "Device response time",
+      "value": 5.2,
+      "unit": "s",
+      "si": "5.2 ± 0.9 s",
+      "source": 7,
+      "kind": "Published Value",
+      "loc": "Original abstract",
+      "original": "5.2 ± 0.9 s",
+      "conditions": "Au@Pd/carboxylated GO–chitosan/glutaraldehyde/GOx electrode, amperometry. Threshold, wet thickness and oxygen conditions unavailable in abstract.",
+      "interpretation": "Qualitative device context only. Our t90 times integrated glucose consumption; a prediction error against this current response would be misleading."
+    },
+    {
+      "name": "Composite glucose interval",
+      "value": "0.02–4.2",
+      "unit": "mM",
+      "si": "0.02–4.2 mol/m³",
+      "source": 7,
+      "kind": "Published Value",
+      "loc": "Original abstract",
+      "original": "2.0 × 10⁻⁵–4.2 × 10⁻³ M",
+      "conditions": "Linear determination range in the composite amperometric experiment.",
+      "interpretation": "Multiply M by 1000. Device-specific calibration interval."
+    },
+    {
+      "name": "Vmax sweep",
+      "value": "0.001–1",
+      "unit": "mol/m³/s",
+      "si": "0.001, 0.01, 0.1, 1 mol m⁻³ s⁻¹",
+      "source": 3,
+      "kind": "Model Assumption",
+      "loc": "Fig. 2, curves 1–4",
+      "original": "10⁻⁹, 10⁻⁸, 10⁻⁷, 10⁻⁶ mol cm⁻³ s⁻¹",
+      "conditions": "Published simulation cases.",
+      "interpretation": "Multiply by 10⁶. This is a scenario envelope, with no probability assigned."
+    },
+    {
+      "name": "Upper thickness design anchor",
+      "value": 80,
+      "unit": "µm",
+      "si": "8 × 10⁻⁵ m",
+      "source": 3,
+      "kind": "Design Variable",
+      "loc": "Fig. 4",
+      "original": "0.008 cm",
+      "conditions": "Calculated enzyme membrane case.",
+      "interpretation": "Numerical exploration bound, separate from the experimental hydrogel thickness."
+    },
+    {
+      "name": "Experimental glucose challenges",
+      "value": "0–30",
+      "unit": "mM",
+      "si": "0, 5, 10, 15, 20, 25, 30 mol/m³",
+      "source": 4,
+      "kind": "Published Value",
+      "loc": "Fig. 2 caption",
+      "original": "0, 5, 10, 15, 20, 25, 30 mM",
+      "conditions": "EDC/NHS-coupled GOx on GO/Pt; 0.4 M PBS, pH 7.4; +0.4 V vs Ag/AgCl.",
+      "interpretation": "Positive range accessible through 30 mM; 0.01 mM lower control limit is an engineering choice."
+    }
+  ],
+  "sweeps": {
+    "D": [
+      8.1e-12,
+      2.5e-10,
+      2.7e-10
+    ],
+    "km": [
+      1.7,
+      45.67
+    ],
+    "v": [
+      0.001,
+      0.01,
+      0.1,
+      1
+    ],
+    "L": [
+      1,
+      5,
+      10,
+      20
+    ]
+  },
+  "design": {
+    "candidates": [
+      1,
+      5,
+      10,
+      20
+    ],
+    "criterionSeconds": 10,
+    "doses": [
+      0.1,
+      0.5,
+      1,
+      5
+    ],
+    "penetrationTime": 0.1
+  }
+}

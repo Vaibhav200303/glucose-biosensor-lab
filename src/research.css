@@ -1,0 +1,492 @@
+/* Reading and presentation surfaces */
+.app {
+  background: #fafbf9;
+  color: #172f37;
+}
+header {
+  background: #173b3e;
+  height: 58px;
+}
+.brand span {
+  color: #d2e7de;
+}
+.brandmark {
+  display: none;
+}
+header .institution {
+  font-size: 14px;
+}
+nav {
+  gap: 30px;
+}
+nav button {
+  font-size: 15px;
+  padding: 15px 0 12px;
+}
+h1,
+h2,
+h3 {
+  color: #193839;
+}
+main {
+  max-width: 1660px;
+  margin: auto;
+  padding-top: 12px;
+  padding-bottom: 32px;
+}
+.overview {
+  padding-top: 16px;
+}
+.intro {
+  display: grid;
+  grid-template-columns: minmax(270px, 0.81fr) minmax(450px, 1.19fr);
+  align-items: center;
+  gap: clamp(25px, 4vw, 80px);
+  padding: 20px 0 34px;
+}
+.introcopy h1,
+.workspace h1,
+.overviewresult h2,
+.progression h2 {
+  font-family: Georgia, Cambria, serif;
+  font-weight: 400;
+  letter-spacing: -0.035em;
+}
+.introcopy h1 {
+  font-size: clamp(34px, 3.6vw, 62px);
+  line-height: 1.07;
+  width: auto;
+  max-width: 17ch;
+  margin: 0 0 22px;
+}
+.introcopy p {
+  font-size: clamp(16px, 1.2vw, 20px);
+  max-width: 49ch;
+  margin: 0 0 13px;
+  line-height: 1.52;
+}
+.introcopy .primary {
+  margin: 9px 0;
+  padding: 11px 17px;
+  font-size: 15px;
+}
+.herofigure {
+  min-width: 0;
+  margin: 0;
+  background: #fff;
+  border: 1px solid #c7d5d2;
+}
+.herofigure .panelhead {
+  border: 0;
+}
+.herofigure .canvaswrap {
+  margin: 0;
+  border-radius: 0;
+}
+.herofigure figcaption {
+  padding: 9px 17px 14px;
+  border-top: 1px solid #e2e7e5;
+  color: #455e61;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.overviewresult {
+  border-block: 1px solid #bed0c8;
+  display: grid;
+  grid-template-columns: minmax(200px, 0.65fr) 1.35fr auto;
+  gap: 28px;
+  align-items: center;
+  padding: 24px 0;
+}
+.overviewresult h2,
+.progression h2 {
+  font-size: 28px;
+}
+.overviewresult p,
+.progression p {
+  font-size: 16px;
+}
+.overviewresult strong {
+  color: #126258;
+}
+.overviewresult button {
+  font-size: 14px;
+}
+.progression {
+  padding-top: 22px;
+}
+.progression ol {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+  padding: 0;
+  margin: 15px 0;
+}
+.progression li {
+  border-top: 2px solid #b9ccc4;
+  padding: 10px 0;
+}
+.progression li:nth-child(2) {
+  border-color: #11776a;
+}
+.progression b,
+.progression small {
+  display: block;
+}
+.progression small {
+  font-size: 13px;
+  color: #486763;
+}
+.progression b {
+  font-size: 18px;
+  margin: 4px 0;
+}
+.projectname {
+  margin-top: 20px;
+  font-size: 13px;
+}
+.workspace {
+  padding: 18px 0;
+}
+.workspace h1 {
+  font-size: clamp(28px, 3vw, 44px);
+  width: auto;
+}
+.workspace p,
+.prose p,
+.prose li,
+.methodintro {
+  font-size: 16px;
+}
+.prose h3,
+.panelhead h3 {
+  font-size: 18px;
+}
+.panel,
+.canvaswrap,
+.notice {
+  border-radius: 3px;
+}
+.panelhead h3 svg,
+.metriclabel svg,
+footer svg {
+  display: none;
+}
+.metriclabel {
+  font-size: 14px;
+}
+.metric p,
+.field p,
+.footnote,
+.chartbody p {
+  font-size: 13px;
+  line-height: 1.45;
+}
+.legend strong,
+.legend span,
+.playback strong,
+.field label {
+  font-size: 14px;
+}
+.panelhead {
+  padding: 12px 16px;
+}
+.number,
+.number input,
+.ends,
+.source,
+.sinput,
+.playback button,
+.playback select {
+  font-size: 13px;
+}
+.dashboard {
+  grid-template-columns: minmax(230px, 0.9fr) minmax(350px, 2fr) minmax(
+      225px,
+      0.9fr
+    );
+}
+.metrics .metric {
+  padding: 16px 0;
+}
+.plotgrid,
+.presentation .plotgrid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.chartarea {
+  height: 230px;
+}
+.chart .panelhead h3 {
+  font-size: 17px;
+}
+.chart .plotkey,
+.sourcebody p,
+.check,
+.methodintro,
+.prose td,
+.prose th {
+  font-size: 14px;
+}
+.methodsread {
+  max-width: 1160px;
+}
+.methodintro {
+  font-size: 17px;
+  max-width: 85ch;
+  line-height: 1.55;
+  margin: 0 0 22px;
+}
+.fold {
+  margin: 16px 0;
+  border-block-start: 1px solid #bccbc6;
+}
+.fold > summary,
+.benchmark details > summary {
+  cursor: pointer;
+  color: #1e514b;
+  font-size: 17px;
+  font-weight: 600;
+  padding: 13px 0;
+}
+.fold[open] > summary {
+  margin-bottom: 4px;
+}
+.methodsread .prose,
+.sweepplot {
+  background: white;
+}
+.benchmark {
+  border-left: 0;
+  border-block: 1px solid #bdcbc8;
+}
+.benchmark table {
+  max-width: 850px;
+}
+.benchmark p,
+.methodsread .prose > p {
+  max-width: 85ch;
+}
+.sweepplot {
+  padding: 16px;
+}
+.sweepplot label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+.sweepplot select {
+  margin-left: 8px;
+}
+.sweepplot .chart {
+  max-width: 900px;
+}
+.calculation {
+  display: block;
+  padding: 8px;
+  color: #29766b;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.recommend {
+  background: #eef4ef;
+}
+.tablewrap {
+  max-width: 100%;
+}
+.prose,
+.methodgrid > *,
+.dashboard > * {
+  min-width: 0;
+}
+.presentation .introcopy p,
+.presentation .chartbody p,
+.presentation .prose p {
+  font-size: 19px;
+}
+.presentation .dashboard {
+  grid-template-columns: 3fr 1fr;
+}
+.presentation .plotkey,
+.presentation .metriclabel {
+  font-size: 17px;
+}
+.presentation .chartarea {
+  height: 300px;
+}
+@media (max-width: 1100px) {
+  .dashboard {
+    grid-template-columns: 245px 1fr;
+  }
+  .metrics {
+    grid-column: 1/-1;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .metrics .panelhead {
+    grid-column: 1/-1;
+  }
+  .overviewresult {
+    grid-template-columns: 1fr 2fr;
+  }
+  .overviewresult button {
+    justify-self: start;
+  }
+  .intro {
+    grid-template-columns: 0.85fr 1.15fr;
+  }
+  .presentation .metrics {
+    grid-column: auto;
+    display: block;
+  }
+}
+@media (max-width: 730px) {
+  .intro,
+  .overviewresult,
+  .progression ol,
+  .dashboard,
+  .presentation .dashboard,
+  .plotgrid,
+  .presentation .plotgrid,
+  .methodgrid {
+    grid-template-columns: 1fr;
+  }
+  .intro {
+    padding: 6px 0 20px;
+    gap: 18px;
+  }
+  .introcopy h1 {
+    max-width: 21ch;
+    font-size: 36px;
+    margin-bottom: 12px;
+  }
+  .overviewresult {
+    gap: 9px;
+    padding: 18px 0;
+  }
+  .progression ol {
+    gap: 5px;
+  }
+  .overviewresult h2,
+  .progression h2 {
+    font-size: 24px;
+  }
+  .progression li {
+    padding: 8px 0;
+  }
+  .metrics {
+    grid-template-columns: 1fr 1fr;
+  }
+  .herofigure figcaption,
+  .prose p,
+  .prose li {
+    font-size: 15px;
+  }
+  nav {
+    gap: 0;
+    justify-content: space-between;
+  }
+  nav button {
+    font-size: 14px;
+  }
+  .prose {
+    padding: 14px;
+  }
+  .number input {
+    width: 50px;
+  }
+  .viewer {
+    grid-row: 1;
+  }
+  .workspace h1 {
+    font-size: 30px;
+  }
+  .presentation .metrics {
+    display: grid;
+  }
+  .overview {
+    padding-top: 12px;
+  }
+}
+@media print {
+  .workspace h1 {
+    font-size: 26px;
+  }
+  .overviewresult {
+    display: block;
+  }
+  .fold:not([open]) {
+    display: none;
+  }
+  .recommend {
+    break-inside: avoid;
+  }
+}
+
+.introcopy h1 {
+  text-wrap: balance;
+}
+.fold summary:hover {
+  color: #08756b;
+}
+.benchmark .tablewrap {
+  max-width: 100%;
+}
+.recommend h2 {
+  font-variant-numeric: tabular-nums;
+}
+.fold > summary:focus-visible,
+summary:focus-visible {
+  outline: 2px solid #16776b;
+  outline-offset: 3px;
+}
+
+.runsummary{display:flex;align-items:start;justify-content:space-between;gap:24px;padding:18px 0 22px;border-block:1px solid #c5d4ce}.runsummary h2{margin:0 0 8px}.runsummary p{max-width:75ch;font-size:16px}.runsummary summary{margin:10px 0;color:#216459;font-size:14px;cursor:pointer}.runsummary button{flex-shrink:0}.runsummary details button{margin-top:8px}@media(max-width:650px){.runsummary{display:block}.runsummary>button{margin-top:8px}}
+.studychart .recharts-legend-wrapper svg{width:18px;height:14px}.studychart .recharts-default-legend{padding:0;margin:0;list-style:none}.studychart .recharts-legend-item{font-size:13px}.studychart{margin-block:12px;}
+
+.dashboard { grid-template-columns: minmax(250px, 0.8fr) minmax(0, 1.7fr); align-items: start; }
+.controls .controlbody { display: grid; gap: 16px; padding: clamp(16px, 2vw, 26px); }
+.controlbody > p, .experiment-note p { margin: 0; line-height: 1.5; }
+.coatings { border: 0; padding: 0; margin: 0; min-width: 0; }
+.coatings legend, .diagram-heading { font-size: 1.15rem; font-weight: 650; }
+.coatings > div { display: flex; gap: 4px; margin-top: 12px; }
+.coatings label { flex: 1; position: relative; text-align: center; cursor: pointer; }
+.coatings input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.coatings span { display: block; padding: 11px 3px; border: 1px solid #879c94; border-radius: 4px; }
+.coatings input:checked + span { background: #24594f; color: white; font-weight: 650; }
+.coatings input:focus-visible + span { outline: 2px solid #176655; outline-offset: 2px; }
+.experiment-note summary { cursor: pointer; color: #24594f; }
+.experiment-note p { margin-top: 8px; }
+.diagram-heading { padding: 12px 16px 0; margin: 0; }
+.comparison-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.comparison-table th, .comparison-table td { padding: 10px 4px; text-align: right; border-bottom: 1px solid #c8d5cf; white-space: normal; }
+.comparison-table th:first-child { text-align: left; }
+.comparison-table .selected-row { background: #e9f2ee; }
+@media (max-width: 760px) { .dashboard, .presentation .dashboard { grid-template-columns: minmax(0,1fr); } .dashboard .viewer { grid-row: auto; } }
+
+.app > header { display: flex; align-items: center; gap: clamp(16px,4vw,60px); height: auto; min-height: 64px; flex-wrap: wrap; }
+header nav { display: flex; align-self: stretch; align-items: stretch; background: transparent; border: 0; margin: 0; padding: 0; }
+header nav button { margin: 0; border: 0; border-bottom: 3px solid transparent; border-radius: 0; background: transparent; color: #dce8e4; }
+header nav button.active, header nav button[aria-current="page"] { color: white; border-bottom-color: #a6d7c6; background: transparent; }
+header nav button:hover { color: white; background: transparent; text-decoration: underline; text-underline-offset: 5px; }
+header .presentation-toggle { margin-left: auto; min-height: 38px; }
+.intro-actions { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+.intro-actions .study-link { background: transparent; border: 0; color: #24594f; text-decoration: underline; text-underline-offset: 4px; padding-inline: 0; }
+.selected-caption { display: block; line-height: 1.3; font-size: 0.78rem; font-weight: 400; color: #305d54; }
+.controlbody .pending-run { color: #335b52; font-size: 0.9rem; }
+#coating-study { scroll-margin-top: 12px; }
+.app button:focus-visible, .app summary:focus-visible { outline: 3px solid #367a69; outline-offset: 2px; }
+.app header button:focus-visible { outline-color: #e1f5ed; outline-offset: -3px; }
+@media(max-width:760px) {
+ .app > header { gap: 0; padding-top: 8px; }
+ header .presentation-toggle { min-height: 38px; }
+ header nav { order: 3; width: 100%; justify-content: space-between; }
+ header nav button { min-height: 44px; }
+ .intro-actions { gap: 4px 14px; }
+}
